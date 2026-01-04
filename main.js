@@ -18,11 +18,14 @@ resultDiv.addEventListener('scroll', ()=>{
 
 function addItem(value) {
     const li = document.createElement('li');
+    const span = document.createElement('span');
     const button = document.createElement('button');
     button.textContent = 'Delele';
     button.onclick = () => removeItem(li);
 
-    li.textContent = value;
+    span.textContent = value;
+
+    li.appendChild(span);
     li.appendChild(button);
 
     resultList.appendChild(li);
