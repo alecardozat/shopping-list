@@ -37,6 +37,7 @@ main div {
     margin: 0.8rem 0;
     width: 80%;
     overflow-y: auto;
+    overflow-x: hidden;
     scroll-behavior: smooth;
     scrollbar-width: thin;
     scrollbar-color: var(--secondary-color) var(--main-color);
@@ -58,11 +59,11 @@ form {
     text-align: center;
 }
 
-form h1{
+form h1 {
     margin: 1rem 0;
 }
 
-label{
+label {
     font-size: 1.2rem;
     font-weight: 500;
 }
@@ -100,7 +101,7 @@ li:hover {
     transform: translateY(-4px);
 }
 
-span{
+span {
     flex: 1;
     overflow-wrap: break-word;
 
@@ -138,7 +139,7 @@ button:active {
     0% {
         opacity: 1;
         transform: translateX(0);
-        max-height: 100px;
+        /* max-height: 100px; */
     }
 
     100% {
